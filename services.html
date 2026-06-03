@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roofing Services | Allen & Jones Roofing — Buffalo, NY</title>
+  <meta name="description" content="Roof replacement, repair, and inspections in Buffalo, NY. Allen & Jones Roofing offers three core services for residential and commercial properties.">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            warm: { 50: '#FAF8F5', 100: '#F5F1EB', 200: '#E8E2D9', 700: '#4A4541', 800: '#2C2825', 900: '#1F1C1A' },
+            accent: { DEFAULT: '#B45309', dark: '#92400E', light: '#FEF3C7' }
+          },
+          fontFamily: { sans: ['system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-warm-50 text-warm-800 font-sans antialiased">
+  <header class="sticky top-0 z-50 bg-warm-50/95 backdrop-blur border-b border-warm-200 shadow-sm">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="text-lg font-bold text-warm-900 hover:text-accent transition-colors">Allen &amp; Jones Roofing</a>
+        <button type="button" id="menu-btn" class="md:hidden p-2 rounded-lg text-warm-800 hover:bg-warm-100" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <ul class="hidden md:flex gap-1 text-sm font-medium">
+          <li><a href="index.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Home</a></li>
+          <li><a href="about.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">About</a></li>
+          <li><a href="services.html" class="px-3 py-2 rounded-lg bg-accent/10 text-accent">Services</a></li>
+          <li><a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Contact</a></li>
+          <li><a href="reviews.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Reviews</a></li>
+        </ul>
+      </div>
+      <ul id="mobile-menu" class="hidden md:hidden pb-4 space-y-1 text-sm font-medium border-t border-warm-200 pt-3">
+        <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Home</a></li>
+        <li><a href="about.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">About</a></li>
+        <li><a href="services.html" class="block px-3 py-2 rounded-lg bg-accent/10 text-accent">Services</a></li>
+        <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Contact</a></li>
+        <li><a href="reviews.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Reviews</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <header class="max-w-3xl">
+      <h1 class="text-3xl sm:text-4xl font-bold text-warm-900">Our services</h1>
+      <p class="mt-3 text-lg text-warm-700">Three focused offerings—done well, every time.</p>
+    </header>
+
+    <div class="mt-10 space-y-6">
+      <article class="bg-white rounded-2xl border border-warm-200 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-start gap-4">
+          <span class="flex-shrink-0 w-14 h-14 rounded-xl bg-accent/10 text-accent flex items-center justify-center font-bold text-xl">1</span>
+          <div>
+            <h2 class="text-xl font-bold text-warm-900">Roof replacement</h2>
+            <!-- EDIT: Service description -->
+            <p class="mt-2 text-warm-700 leading-relaxed">
+              When repairs aren’t enough, we handle full roof replacements with premium shingles, proper ventilation, and ice-and-water shield where Buffalo winters demand it.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl border border-warm-200 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-start gap-4">
+          <span class="flex-shrink-0 w-14 h-14 rounded-xl bg-accent/10 text-accent flex items-center justify-center font-bold text-xl">2</span>
+          <div>
+            <h2 class="text-xl font-bold text-warm-900">Roof repair</h2>
+            <!-- EDIT: Service description -->
+            <p class="mt-2 text-warm-700 leading-relaxed">
+              From missing shingles to chimney flashing and storm damage, we diagnose leaks fast and fix them before small problems become big bills.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl border border-warm-200 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-start gap-4">
+          <span class="flex-shrink-0 w-14 h-14 rounded-xl bg-accent/10 text-accent flex items-center justify-center font-bold text-xl">3</span>
+          <div>
+            <h2 class="text-xl font-bold text-warm-900">Roof inspections</h2>
+            <!-- EDIT: Service description -->
+            <p class="mt-2 text-warm-700 leading-relaxed">
+              Buying or selling a home? Need documentation for insurance? Our detailed inspections come with photos and a clear report you can act on.
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <section class="mt-12 bg-warm-100 rounded-2xl border border-warm-200 p-6 sm:p-8 text-center">
+      <p class="text-warm-700">Not sure which service you need? We’ll walk you through it.</p>
+      <a href="contact.html" class="mt-4 inline-flex items-center justify-center px-6 py-3 rounded-lg bg-accent text-white font-semibold hover:bg-accent-dark transition-colors">
+        Request a free estimate
+      </a>
+    </section>
+  </main>
+
+  <footer class="bg-warm-900 text-warm-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div>
+        <p class="font-bold text-white">Allen &amp; Jones Roofing</p>
+        <p class="mt-1 text-sm text-warm-200">Buffalo, NY — Roofing specialists</p>
+      </div>
+      <div class="text-sm">
+        <a href="tel:7169947663" class="text-accent-light hover:text-white font-semibold transition-colors">(716) 994-7663</a>
+        <p class="mt-2 text-warm-300">&copy; <span id="year"></span> Allen &amp; Jones Roofing. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

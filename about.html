@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Allen & Jones Roofing — Buffalo, NY</title>
+  <meta name="description" content="Meet the team behind Allen & Jones Roofing in Buffalo. Our story, values, and commitment to quality roofing for Western New York homes and businesses.">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            warm: { 50: '#FAF8F5', 100: '#F5F1EB', 200: '#E8E2D9', 700: '#4A4541', 800: '#2C2825', 900: '#1F1C1A' },
+            accent: { DEFAULT: '#B45309', dark: '#92400E', light: '#FEF3C7' }
+          },
+          fontFamily: { sans: ['system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-warm-50 text-warm-800 font-sans antialiased">
+  <header class="sticky top-0 z-50 bg-warm-50/95 backdrop-blur border-b border-warm-200 shadow-sm">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="text-lg font-bold text-warm-900 hover:text-accent transition-colors">Allen &amp; Jones Roofing</a>
+        <button type="button" id="menu-btn" class="md:hidden p-2 rounded-lg text-warm-800 hover:bg-warm-100" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <ul class="hidden md:flex gap-1 text-sm font-medium">
+          <li><a href="index.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Home</a></li>
+          <li><a href="about.html" class="px-3 py-2 rounded-lg bg-accent/10 text-accent">About</a></li>
+          <li><a href="services.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Services</a></li>
+          <li><a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Contact</a></li>
+          <li><a href="reviews.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Reviews</a></li>
+        </ul>
+      </div>
+      <ul id="mobile-menu" class="hidden md:hidden pb-4 space-y-1 text-sm font-medium border-t border-warm-200 pt-3">
+        <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Home</a></li>
+        <li><a href="about.html" class="block px-3 py-2 rounded-lg bg-accent/10 text-accent">About</a></li>
+        <li><a href="services.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Services</a></li>
+        <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Contact</a></li>
+        <li><a href="reviews.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Reviews</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <header class="max-w-3xl">
+      <h1 class="text-3xl sm:text-4xl font-bold text-warm-900">Our story</h1>
+      <p class="mt-3 text-lg text-warm-700">Built in Buffalo, for Buffalo roofs.</p>
+    </header>
+
+    <article class="mt-10 prose prose-warm max-w-3xl space-y-6 text-warm-700 leading-relaxed">
+      <p>
+        <!-- EDIT: Replace with your founding story -->
+        Allen &amp; Jones Roofing started with a simple idea: homeowners in Buffalo deserve a roofing company that answers the phone, shows up when promised, and leaves a clean job site. What began as a two-person crew tackling neighborhood repairs has grown into a trusted local name—without losing the personal touch.
+      </p>
+      <p>
+        <!-- EDIT: Why you exist -->
+        We exist because a roof is more than shingles—it’s peace of mind through lake-effect snow, spring rains, and summer heat. Too many families have been burned by fly-by-night contractors. We built this company to be the opposite: licensed, insured, transparent pricing, and workmanship you can see from the street.
+      </p>
+
+      <section class="bg-white rounded-2xl border border-warm-200 p-6 sm:p-8 shadow-sm">
+        <h2 class="text-xl font-bold text-warm-900">Who runs the business</h2>
+        <p class="mt-3">
+          <!-- EDIT: Names and roles -->
+          <strong>[Owner Name]</strong> leads field operations and quality control, with over [X] years on Buffalo roofs. <strong>[Partner/Manager Name]</strong> handles estimates, scheduling, and customer care—so you always know who you’re talking to.
+        </p>
+        <p class="mt-3 text-sm text-warm-600">
+          Tip: Add a team photo here when you have one. A square image around 800×800px works well.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-xl font-bold text-warm-900">What we believe</h2>
+        <ul class="mt-3 space-y-2 list-disc list-inside text-warm-700">
+          <li>Honest inspections—even when the answer is “you’re fine for another few years.”</li>
+          <li>Clear written estimates before any work begins.</li>
+          <li>Respect for your property: magnet sweeps, tarps, and daily cleanup.</li>
+          <li>Standing behind every job with responsive follow-up.</li>
+        </ul>
+      </section>
+
+      <p>
+        <!-- EDIT: Local tie-in -->
+        We live and work in Western New York. When you hire Allen &amp; Jones Roofing, you’re supporting a local crew that understands Buffalo building codes, weather patterns, and the neighborhoods we serve—from the Elmwood Village to the suburbs and beyond.
+      </p>
+
+      <div class="pt-4">
+        <a href="contact.html" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-accent text-white font-semibold hover:bg-accent-dark transition-colors">
+          Get in touch
+        </a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="bg-warm-900 text-warm-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div>
+        <p class="font-bold text-white">Allen &amp; Jones Roofing</p>
+        <p class="mt-1 text-sm text-warm-200">Buffalo, NY — Roofing specialists</p>
+      </div>
+      <div class="text-sm">
+        <a href="tel:7169947663" class="text-accent-light hover:text-white font-semibold transition-colors">(716) 994-7663</a>
+        <p class="mt-2 text-warm-300">&copy; <span id="year"></span> Allen &amp; Jones Roofing. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

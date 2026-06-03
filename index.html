@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allen & Jones Roofing | Buffalo’s Top Choice for Roofing</title>
+  <meta name="description" content="Allen & Jones Roofing in Buffalo, NY — residential and commercial roofing, repairs, and inspections. Buffalo’s top choice for roofing. Call (716) 994-7663.">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            warm: { 50: '#FAF8F5', 100: '#F5F1EB', 200: '#E8E2D9', 700: '#4A4541', 800: '#2C2825', 900: '#1F1C1A' },
+            accent: { DEFAULT: '#B45309', dark: '#92400E', light: '#FEF3C7' }
+          },
+          fontFamily: { sans: ['system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-warm-50 text-warm-800 font-sans antialiased">
+  <header class="sticky top-0 z-50 bg-warm-50/95 backdrop-blur border-b border-warm-200 shadow-sm">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="text-lg font-bold text-warm-900 hover:text-accent transition-colors">
+          Allen &amp; Jones Roofing
+        </a>
+        <button type="button" id="menu-btn" class="md:hidden p-2 rounded-lg text-warm-800 hover:bg-warm-100" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <ul class="hidden md:flex gap-1 text-sm font-medium">
+          <li><a href="index.html" class="px-3 py-2 rounded-lg bg-accent/10 text-accent">Home</a></li>
+          <li><a href="about.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">About</a></li>
+          <li><a href="services.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Services</a></li>
+          <li><a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Contact</a></li>
+          <li><a href="reviews.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Reviews</a></li>
+        </ul>
+      </div>
+      <ul id="mobile-menu" class="hidden md:hidden pb-4 space-y-1 text-sm font-medium border-t border-warm-200 pt-3">
+        <li><a href="index.html" class="block px-3 py-2 rounded-lg bg-accent/10 text-accent">Home</a></li>
+        <li><a href="about.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">About</a></li>
+        <li><a href="services.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Services</a></li>
+        <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Contact</a></li>
+        <li><a href="reviews.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Reviews</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden bg-gradient-to-br from-warm-100 via-warm-50 to-accent-light/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <p class="text-sm font-semibold text-accent uppercase tracking-wide mb-3">Buffalo, NY</p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-warm-900 leading-tight max-w-3xl">
+          Allen &amp; Jones Roofing
+        </h1>
+        <p class="mt-4 text-xl sm:text-2xl text-warm-700 max-w-2xl">
+          Buffalo’s top choice for roofing!
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="contact.html" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-accent text-white font-semibold hover:bg-accent-dark transition-colors shadow-md">
+            Contact us today
+          </a>
+          <a href="tel:7169947663" class="inline-flex items-center justify-center px-6 py-3 rounded-lg border-2 border-warm-300 text-warm-800 font-semibold hover:border-accent hover:text-accent transition-colors">
+            (716) 994-7663
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20" aria-labelledby="services-heading">
+      <h2 id="services-heading" class="text-2xl sm:text-3xl font-bold text-warm-900 text-center">What we do best</h2>
+      <p class="mt-2 text-center text-warm-700 max-w-xl mx-auto">Trusted roofing services for homes and businesses across Buffalo.</p>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="bg-white rounded-2xl border border-warm-200 p-6 shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-4" aria-hidden="true">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-warm-900">Roof replacement</h3>
+          <p class="mt-2 text-warm-700 text-sm leading-relaxed">Full tear-offs and new installations built for Western New York weather.</p>
+          <a href="services.html" class="mt-4 inline-block text-sm font-semibold text-accent hover:text-accent-dark">Learn more →</a>
+        </article>
+        <article class="bg-white rounded-2xl border border-warm-200 p-6 shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-4" aria-hidden="true">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-warm-900">Roof repair</h3>
+          <p class="mt-2 text-warm-700 text-sm leading-relaxed">Leak fixes, storm damage, and flashing repairs done right the first time.</p>
+          <a href="services.html" class="mt-4 inline-block text-sm font-semibold text-accent hover:text-accent-dark">Learn more →</a>
+        </article>
+        <article class="bg-white rounded-2xl border border-warm-200 p-6 shadow-sm hover:shadow-md transition-shadow sm:col-span-2 lg:col-span-1">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-4" aria-hidden="true">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-warm-900">Roof inspections</h3>
+          <p class="mt-2 text-warm-700 text-sm leading-relaxed">Honest assessments before you buy, sell, or file an insurance claim.</p>
+          <a href="services.html" class="mt-4 inline-block text-sm font-semibold text-accent hover:text-accent-dark">Learn more →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="bg-warm-100 border-y border-warm-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+        <h2 class="text-2xl sm:text-3xl font-bold text-warm-900">About in 60 seconds</h2>
+        <p class="mt-4 text-warm-700 leading-relaxed max-w-3xl">
+          Allen &amp; Jones Roofing is a Buffalo-based team focused on dependable roofs and straightforward communication. We show up on time, explain your options clearly, and stand behind our work—whether you need a quick repair or a full replacement. Local crews, quality materials, and a name your neighbors can trust.
+        </p>
+        <a href="about.html" class="mt-6 inline-flex items-center font-semibold text-accent hover:text-accent-dark transition-colors">
+          Read our full story →
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-warm-900 text-warm-100 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div>
+        <p class="font-bold text-white">Allen &amp; Jones Roofing</p>
+        <p class="mt-1 text-sm text-warm-200">Buffalo, NY — Roofing specialists</p>
+      </div>
+      <div class="text-sm">
+        <a href="tel:7169947663" class="text-accent-light hover:text-white font-semibold transition-colors">(716) 994-7663</a>
+        <p class="mt-2 text-warm-300">&copy; <span id="year"></span> Allen &amp; Jones Roofing. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

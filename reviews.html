@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Reviews | Allen & Jones Roofing — Buffalo, NY</title>
+  <meta name="description" content="Read what Buffalo homeowners say about Allen & Jones Roofing. Customer reviews and testimonials for our roofing services.">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            warm: { 50: '#FAF8F5', 100: '#F5F1EB', 200: '#E8E2D9', 700: '#4A4541', 800: '#2C2825', 900: '#1F1C1A' },
+            accent: { DEFAULT: '#B45309', dark: '#92400E', light: '#FEF3C7' }
+          },
+          fontFamily: { sans: ['system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-warm-50 text-warm-800 font-sans antialiased">
+  <header class="sticky top-0 z-50 bg-warm-50/95 backdrop-blur border-b border-warm-200 shadow-sm">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="text-lg font-bold text-warm-900 hover:text-accent transition-colors">Allen &amp; Jones Roofing</a>
+        <button type="button" id="menu-btn" class="md:hidden p-2 rounded-lg text-warm-800 hover:bg-warm-100" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <ul class="hidden md:flex gap-1 text-sm font-medium">
+          <li><a href="index.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Home</a></li>
+          <li><a href="about.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">About</a></li>
+          <li><a href="services.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Services</a></li>
+          <li><a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-warm-100 transition-colors">Contact</a></li>
+          <li><a href="reviews.html" class="px-3 py-2 rounded-lg bg-accent/10 text-accent">Reviews</a></li>
+        </ul>
+      </div>
+      <ul id="mobile-menu" class="hidden md:hidden pb-4 space-y-1 text-sm font-medium border-t border-warm-200 pt-3">
+        <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Home</a></li>
+        <li><a href="about.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">About</a></li>
+        <li><a href="services.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Services</a></li>
+        <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-warm-100">Contact</a></li>
+        <li><a href="reviews.html" class="block px-3 py-2 rounded-lg bg-accent/10 text-accent">Reviews</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <header class="max-w-3xl text-center mx-auto">
+      <h1 class="text-3xl sm:text-4xl font-bold text-warm-900">Customer reviews</h1>
+      <p class="mt-3 text-lg text-warm-700">Replace the placeholders below with real Google reviews when ready.</p>
+      <div class="mt-2 flex justify-center gap-0.5 text-accent" aria-label="5 star rating placeholder">
+        <span aria-hidden="true">★★★★★</span>
+      </div>
+    </header>
+
+    <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- EDIT: Review 1 -->
+      <article class="bg-white rounded-2xl border border-warm-200 p-6 shadow-sm flex flex-col">
+        <div class="text-accent text-lg" aria-hidden="true">★★★★★</div>
+        <blockquote class="mt-3 text-warm-700 text-sm leading-relaxed flex-grow">
+          “[Paste your Google review text here. Example: They replaced our roof in three days and cleaned up perfectly. Highly recommend!]”
+        </blockquote>
+        <footer class="mt-4 pt-4 border-t border-warm-100">
+          <p class="font-semibold text-warm-900">[Reviewer Name]</p>
+          <p class="text-xs text-warm-600">[Month Year] · Google Review</p>
+        </footer>
+      </article>
+
+      <!-- EDIT: Review 2 -->
+      <article class="bg-white rounded-2xl border border-warm-200 p-6 shadow-sm flex flex-col">
+        <div class="text-accent text-lg" aria-hidden="true">★★★★★</div>
+        <blockquote class="mt-3 text-warm-700 text-sm leading-relaxed flex-grow">
+          “[Paste your Google review text here.]”
+        </blockquote>
+        <footer class="mt-4 pt-4 border-t border-warm-100">
+          <p class="font-semibold text-warm-900">[Reviewer Name]</p>
+          <p class="text-xs text-warm-600">[Month Year] · Google Review</p>
+        </footer>
+      </article>
+
+      <!-- EDIT: Review 3 -->
+      <article class="bg-white rounded-2xl border border-warm-200 p-6 shadow-sm flex flex-col sm:col-span-2 lg:col-span-1">
+        <div class="text-accent text-lg" aria-hidden="true">★★★★★</div>
+        <blockquote class="mt-3 text-warm-700 text-sm leading-relaxed flex-grow">
+          “[Paste your Google review text here.]”
+        </blockquote>
+        <footer class="mt-4 pt-4 border-t border-warm-100">
+          <p class="font-semibold text-warm-900">[Reviewer Name]</p>
+          <p class="text-xs text-warm-600">[Month Year] · Google Review</p>
+        </footer>
+      </article>
+    </div>
+
+    <p class="mt-10 text-center text-sm text-warm-600">
+      Leave us a review on Google when you’re ready—we’ll link it here.
+    </p>
+    <div class="mt-6 text-center">
+      <a href="contact.html" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-accent text-white font-semibold hover:bg-accent-dark transition-colors">
+        Work with us
+      </a>
+    </div>
+  </main>
+
+  <footer class="bg-warm-900 text-warm-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div>
+        <p class="font-bold text-white">Allen &amp; Jones Roofing</p>
+        <p class="mt-1 text-sm text-warm-200">Buffalo, NY — Roofing specialists</p>
+      </div>
+      <div class="text-sm">
+        <a href="tel:7169947663" class="text-accent-light hover:text-white font-semibold transition-colors">(716) 994-7663</a>
+        <p class="mt-2 text-warm-300">&copy; <span id="year"></span> Allen &amp; Jones Roofing. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
